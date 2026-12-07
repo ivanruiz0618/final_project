@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!--
+    Author:      Ivan Ruiz
+    Date:        December 6, 2026
+    File:        index.html
+    Description: Home page of a student fan site about Manchester United Football Club.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Home page of a student fan site about Manchester United Football Club.">
+    <meta name="author" content="Ivan Ruiz">
+    <title>Red Devils Hub | Manchester United Fan Site - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a class="site-title" href="index.html">Red <span>Devils</span> Hub</a>
+            <nav aria-label="Main navigation">
+                <ul>
+                <li><a href="index.html" class="current" aria-current="page">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="legends.html">Legends</a></li>
+                <li><a href="trophies.html">Trophies</a></li>
+                <li><a href="stadium.html">Old Trafford</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="images/old-trafford-aerial.jpg" alt="Aerial photo of Old Trafford stadium lit up at dusk" width="1500" height="1000">
+            <div class="hero-text">
+                <h1>Welcome to Red Devils Hub</h1>
+                <p>A fan&rsquo;s guide to the history, heroes and home of Manchester United.</p>
+            </div>
+        </section>
+        <p class="photo-credit">Photo: Manchester United (MUFC), via <a href="https://frontofficesports.com/article/man-u-considers-tearing-down-old-trafford/">Front Office Sports</a></p>
+
+        <h2>Why Manchester United?</h2>
+        <p>Manchester United is one of the most famous football clubs in the world. Founded by railway
+           workers in 1878, the club rose from a muddy pitch in Newton Heath to become a global name,
+           survived the tragedy of the 1958 Munich air disaster, and went on to win more English league
+           titles than almost any other club. I built this site to bring together the parts of the
+           club&rsquo;s story that I find most interesting.</p>
+
+        <h2>Quick Facts</h2>
+        <ul class="fact-list">
+            <li><strong>Founded:</strong> 1878 as Newton Heath LYR Football Club</li>
+            <li><strong>Nickname:</strong> The Red Devils</li>
+            <li><strong>Home ground:</strong> Old Trafford, &ldquo;The Theatre of Dreams&rdquo;</li>
+            <li><strong>League titles:</strong> 20 English top-flight championships</li>
+            <li><strong>European Cups:</strong> 3 (1968, 1999 and 2008)</li>
+            <li><strong>Club colors:</strong> Red shirts, white shorts and black socks</li>
+        </ul>
+
+        <h2>Explore the Site</h2>
+        <div class="card-grid">
+            <article class="card">
+                <h3>History</h3>
+                <p>From Newton Heath to the Treble: key moments that shaped the club.</p>
+                <a class="button" href="history.html">Read the history</a>
+            </article>
+            <article class="card">
+                <h3>Legends</h3>
+                <p>Meet the players who made the red shirt famous around the world.</p>
+                <a class="button" href="legends.html">Meet the legends</a>
+            </article>
+            <article class="card">
+                <h3>Trophies</h3>
+                <p>A full breakdown of the club&rsquo;s major honours at home and in Europe.</p>
+                <a class="button" href="trophies.html">See the trophies</a>
+            </article>
+            <article class="card">
+                <h3>Old Trafford</h3>
+                <p>Inside the Theatre of Dreams, the club&rsquo;s home since 1910.</p>
+                <a class="button" href="stadium.html">Visit the stadium</a>
+            </article>
+            <article class="card">
+                <h3>Contact</h3>
+                <p>Tell me your favorite player or era and share your feedback on the site.</p>
+                <a class="button" href="contact.html">Get in touch</a>
+            </article>
+        </div>
+
+        <h2>Matchday Reel</h2>
+        <p>A short photo reel of Old Trafford, the fans, the Munich memorial and the players.</p>
+        <div class="video-box">
+            <video controls preload="metadata" poster="images/reel-poster.jpg" width="1280" height="720">
+                <source src="media/matchday-reel.mp4" type="video/mp4">
+                Your browser does not support the video element.
+                <a href="media/matchday-reel.mp4">Download the video</a> instead.
+            </video>
+        </div>
+    </main>
+
+    <footer>
+        <p>Questions or comments? Email me at <a href="mailto:iruiz062@fiu.edu">iruiz062@fiu.edu</a></p>
+        <p>Site created by Ivan Ruiz for COP 3835 &middot; Florida International University &middot; 2026</p>
+        <p>This is a student fan project and is not affiliated with Manchester United Football Club.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,551 @@
+/*
+  Author:      Ivan Ruiz
+  Date:        December 6, 2026
+  File:        styles.css
+  Description: Shared stylesheet for the Manchester United final project site.
+               Controls all colors, fonts, layout, navigation, tables, forms,
+               and responsive (RWD) breakpoints for every page.
+*/
+
+/* ---------- Color and font variables ---------- */
+:root {
+    --red: #da291c;
+    --dark-red: #8b0f0a;
+    --black: #111111;
+    --gold: #fbe122;
+    --cream: #f7f3ec;
+    --white: #ffffff;
+    --gray: #5c5c5c;
+    --heading-font: "Oswald", Arial, sans-serif;
+    --body-font: "Source Sans 3", Arial, sans-serif;
+}
+
+/* ---------- Base styles ---------- */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: var(--body-font);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: var(--black);
+    background-color: var(--cream);
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1, h2, h3 {
+    font-family: var(--heading-font);
+    font-weight: 600;
+    line-height: 1.2;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+h1 { font-size: 2.4rem; margin: 0 0 0.5rem; }
+h2 { font-size: 1.7rem; color: var(--dark-red); margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.25rem; margin: 1.25rem 0 0.5rem; }
+
+a {
+    color: var(--dark-red);
+}
+
+a:hover,
+a:focus {
+    color: var(--red);
+}
+
+/* ---------- Header ---------- */
+header {
+    background-color: var(--black);
+    color: var(--white);
+    border-bottom: 6px solid var(--red);
+}
+
+.header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.site-title {
+    font-family: var(--heading-font);
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--white);
+    text-decoration: none;
+}
+
+.site-title span {
+    color: var(--red);
+}
+
+.site-title:hover,
+.site-title:focus {
+    color: var(--gold);
+}
+
+/* ---------- Navigation ---------- */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+nav a {
+    display: block;
+    padding: 0.5rem 0.8rem;
+    font-family: var(--heading-font);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: var(--red);
+    color: var(--white);
+}
+
+nav a.current {
+    background-color: var(--red);
+    color: var(--white);
+}
+
+/* ---------- Hero banner (home page) ---------- */
+.hero {
+    position: relative;
+    background-color: var(--black);
+}
+
+.hero img {
+    width: 100%;
+    height: 520px;
+    object-position: center 40%;
+    object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 1.5rem 1.25rem;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+    color: var(--white);
+    text-align: center;
+}
+
+.hero-text p {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+/* ---------- Page banner (sub pages) ---------- */
+.page-banner {
+    background-color: var(--red);
+    color: var(--white);
+    text-align: center;
+    padding: 2rem 1.25rem;
+}
+
+.page-banner p {
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+/* ---------- Main content ---------- */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem 1.25rem 3rem;
+}
+
+.breadcrumb {
+    font-size: 0.95rem;
+    color: var(--gray);
+    margin: 1rem 0 0;
+}
+
+/* Two-column layout: text + image */
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    margin: 1.5rem 0;
+}
+
+figure {
+    margin: 0;
+    background-color: var(--white);
+    border: 1px solid #ddd5c8;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+figcaption {
+    padding: 0.6rem 0.9rem;
+    font-size: 0.95rem;
+    color: var(--gray);
+}
+
+/* Card grid (home page links) */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.card {
+    background-color: var(--white);
+    border-top: 5px solid var(--red);
+    border-radius: 6px;
+    padding: 1.25rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: var(--red);
+    color: var(--white);
+    font-family: var(--heading-font);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.button:hover,
+.button:focus {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+/* Highlight box */
+.callout {
+    background-color: var(--black);
+    color: var(--white);
+    border-left: 8px solid var(--gold);
+    padding: 1.25rem 1.5rem;
+    border-radius: 4px;
+    margin: 2rem 0;
+}
+
+.callout h2 {
+    color: var(--gold);
+    margin-top: 0;
+}
+
+/* ---------- Lists ---------- */
+.fact-list {
+    padding-left: 1.25rem;
+}
+
+.fact-list li {
+    margin-bottom: 0.4rem;
+}
+
+.fact-list li::marker {
+    color: var(--red);
+}
+
+.timeline {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+    border-left: 4px solid var(--red);
+}
+
+.timeline li {
+    position: relative;
+    padding: 0 0 1.25rem 1.5rem;
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: -11px;
+    top: 0.35rem;
+    width: 18px;
+    height: 18px;
+    background-color: var(--gold);
+    border: 3px solid var(--red);
+    border-radius: 50%;
+}
+
+.timeline .year {
+    font-family: var(--heading-font);
+    font-size: 1.2rem;
+    color: var(--dark-red);
+    display: block;
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+    overflow-x: auto;
+    margin: 1.5rem 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+caption {
+    caption-side: top;
+    text-align: left;
+    font-family: var(--heading-font);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    padding-bottom: 0.5rem;
+}
+
+th,
+td {
+    padding: 0.7rem 0.9rem;
+    text-align: left;
+    border-bottom: 1px solid #e3ddd3;
+}
+
+thead th {
+    background-color: var(--red);
+    color: var(--white);
+    font-family: var(--heading-font);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fbf8f3;
+}
+
+tbody tr:hover {
+    background-color: #fdeaea;
+}
+
+tfoot td {
+    font-weight: bold;
+    background-color: var(--black);
+    color: var(--white);
+}
+
+.number {
+    text-align: center;
+}
+
+/* ---------- Video ---------- */
+.video-box {
+    max-width: 800px;
+    margin: 1.5rem auto;
+}
+
+.video-box video {
+    width: 100%;
+    border: 4px solid var(--black);
+    border-radius: 6px;
+}
+
+/* ---------- Form ---------- */
+form {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    max-width: 700px;
+}
+
+fieldset {
+    border: 1px solid #ddd5c8;
+    border-radius: 6px;
+    margin: 0 0 1.25rem;
+    padding: 1rem 1.25rem;
+}
+
+legend {
+    font-family: var(--heading-font);
+    text-transform: uppercase;
+    color: var(--dark-red);
+    padding: 0 0.4rem;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin: 0.75rem 0 0.25rem;
+}
+
+.inline-label {
+    display: inline;
+    font-weight: normal;
+    margin: 0 1rem 0 0.3rem;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.6rem;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    border: 1px solid #bdb5a8;
+    border-radius: 4px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid var(--gold);
+    border-color: var(--red);
+}
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 0.65rem 1.4rem;
+    font-family: var(--heading-font);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 0.5rem;
+}
+
+input[type="submit"] {
+    background-color: var(--red);
+    color: var(--white);
+}
+
+input[type="reset"] {
+    background-color: #d9d3c9;
+    color: var(--black);
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: var(--black);
+    color: #cccccc;
+    text-align: center;
+    padding: 1.5rem 1.25rem;
+    border-top: 6px solid var(--red);
+    font-size: 0.95rem;
+}
+
+footer a {
+    color: var(--gold);
+}
+
+footer a:hover,
+footer a:focus {
+    color: var(--white);
+}
+
+footer p {
+    margin: 0.3rem 0;
+}
+
+/* ---------- Responsive Web Design (RWD) ---------- */
+
+/* Tablets */
+@media only screen and (max-width: 900px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+
+/* Phones */
+@media only screen and (max-width: 640px) {
+    .header-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    nav a {
+        padding: 0.4rem 0.6rem;
+        font-size: 0.95rem;
+    }
+
+    .split,
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero img {
+        height: 260px;
+    }
+
+    .hero-text {
+        position: static;
+        background: var(--black);
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    th,
+    td {
+        padding: 0.5rem;
+        font-size: 0.95rem;
+    }
+}
+
+/* Photo credit under the home page banner */
+.photo-credit {
+    font-size: 0.85rem;
+    color: var(--gray);
+    text-align: right;
+    margin: 0.4rem 0 0;
+}
